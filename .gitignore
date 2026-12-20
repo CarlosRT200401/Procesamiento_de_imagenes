@@ -1,0 +1,17 @@
+# Figuras que genera main.m
+resultados/
+
+# Archivos originales del proyecto (ya están divididos en src/)
+Proyecto_pid/
+
+# MATLAB
+*.asv
+*.mex*
+slprj/
+*.autosave
+codegen/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
